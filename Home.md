@@ -8,10 +8,10 @@
 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto  <br>
    Empresas de machine learning ou que trabalham com redes neurais de forma próxima ou não.
 5. Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto. <br> 
-    Etapa 1 – Desenvolvimento da conexão do app com a rede neural.
-    Etapa 2 – visualização e acompanhamento da rede neural destacada e do grupo em geral.
-    Etapa 3– Geração de relatório considerando o grupo e a rede neural mais evoluída. 
-    Etapa 4 – Desenvolvimento da Interface Gráfica que corresponde aos relatórios anteriormente gerados.
+    Etapa 1 – Desenvolvimento da conexão do app com a rede neural. <br>
+    Etapa 2 – visualização e acompanhamento da rede neural destacada e do grupo em geral.<br>
+    Etapa 3– Geração de relatório considerando o grupo e a rede neural mais evoluída. <br>
+    Etapa 4 – Desenvolvimento da Interface Gráfica que corresponde aos relatórios anteriormente gerados.<br>
    
 6. Descreva quais recursos a equipe dispõe para este desenvolvimento.  <br>
 - Computadores.
