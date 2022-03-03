@@ -1,5 +1,5 @@
 
-1. O problema ou oportunidade percebida 
+1. O problema ou oportunidade percebida <br>
   Redes Neurais demoram para evoluir e o programador quase que com certeza vai minimizar sua visualização dela e ir trabalhar em outra coisa, ter a evolução dela mapeada no celular auxilia na visualização dela e não prende o programador no programa ou em ter que ficar olhando o tempo todo.
 2. A razão ou justificativa para esta demanda 
    Poder visualizar o trabalho e evolução da rede neural por meio do celular.
