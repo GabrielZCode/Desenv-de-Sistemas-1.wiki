@@ -12,6 +12,8 @@
     Etapa 2 – visualização e acompanhamento da rede neural destacada e do grupo em geral.<br>
     Etapa 3– Geração de relatório considerando o grupo e a rede neural mais evoluída. <br>
     Etapa 4 – Desenvolvimento da Interface Gráfica que corresponde aos relatórios anteriormente gerados.<br>
+    Etapa 5 - Otimização do app <br>
+    Etapa 6 - Validações , testes e manutenção do app. <br>
    
 6. Descreva quais recursos a equipe dispõe para este desenvolvimento.  <br>
 - Computadores.
