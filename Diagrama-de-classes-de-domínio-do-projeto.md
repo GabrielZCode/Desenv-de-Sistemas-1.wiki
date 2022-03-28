@@ -2,3 +2,5 @@
 // Quais classes teremos neste projeto? Quais são os atributos(nome e tipo) e métodos(funções) de cada classe? 
 //Qual a relação entre elas(multiplicidade e associação) ?
 // Trabalho em grupo
+
+![](./Diagrama.png)
