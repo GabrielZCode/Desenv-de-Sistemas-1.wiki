@@ -3,4 +3,4 @@
 //Qual a relação entre elas(multiplicidade e associação) ?
 // Trabalho em grupo
 
-![](./Diagrama.png)
+![](https://github.com/GabrielZCode/Desenv-de-Sistemas-1/Diagrama.png)
