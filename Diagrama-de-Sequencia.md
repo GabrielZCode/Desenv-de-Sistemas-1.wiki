@@ -1,0 +1,1 @@
+Segue diagrama de Sequencia
