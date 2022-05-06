@@ -1,1 +1,1 @@
-![]("https://github.com/GabrielZCode/Desenv-de-Sistemas-1/Diagrama.png")
+![](https://github.com/GabrielZCode/Desenv-de-Sistemas-1/blob/main/Diagrama.png.png)
