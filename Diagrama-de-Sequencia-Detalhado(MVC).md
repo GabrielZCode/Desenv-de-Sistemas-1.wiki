@@ -1,0 +1,1 @@
+![](https://github.com/GabrielZCode/Desenv-de-Sistemas-1/blob/main/Diagrama%20de%20Sequencia%20Detalhado.drawio.png)
