@@ -1,2 +1,3 @@
 Segue Diagrama de Casos de Uso<br>
-![](https://github.com/GabrielZCode/Desenv-de-Sistemas-1/blob/main/Diagrama-Casos%20de%20Uso.PNG)"
+![classe](https://user-images.githubusercontent.com/99227897/171323389-b9cb871c-c3f5-4561-b3f2-d98f3d271708.png)
+
