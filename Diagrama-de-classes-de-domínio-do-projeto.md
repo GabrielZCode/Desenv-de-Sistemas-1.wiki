@@ -1,2 +1,2 @@
 Segue Diagrama de classes<br>
-![](https://github.com/GabrielZCode/Desenv-de-Sistemas-1/blob/main/Diagrama.png.png)
+![classe](https://user-images.githubusercontent.com/99227897/171323963-7fd8d29c-b856-48c8-a01b-1cc09577a407.png)
